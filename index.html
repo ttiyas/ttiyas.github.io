@@ -3,22 +3,148 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Personal website of Tiyas">
-    <title>Tiyas - Personal Portfolio</title>
+    <meta name="description" content="Personal website and resume of Tiyas Das, Data Engineer">
+    <title>Tiyas Das - Data Engineer</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800&display=swap" rel="stylesheet">
 </head>
 <body>
     <div class="background-animation"></div>
-    <main class="container">
+    
+    <div class="hero">
         <header class="glass-panel">
-            <h1>Hi, I'm <span class="highlight">Tiyas</span></h1>
-            <p class="subtitle">Welcome to my personal corner of the web.</p>
+            <h1>Hi, I'm <span class="highlight">Tiyas Das</span></h1>
+            <p class="subtitle">Results-driven Data Engineer</p>
             <div class="social-links">
-                <a href="https://github.com/ttiyas" target="_blank" class="btn">GitHub Profile</a>
+                <a href="https://github.com/ttiyas" target="_blank" class="btn">GitHub</a>
+                <a href="https://www.linkedin.com/in/tiyas-das-97a99b1ab" target="_blank" class="btn">LinkedIn</a>
+                <a href="mailto:ttiyasdas@email.com" class="btn">Email</a>
             </div>
         </header>
+    </div>
+
+    <main class="container">
+        <section class="section fade-in">
+            <h2 class="section-title">About Me</h2>
+            <div class="card">
+                <p class="card-content">
+                    Results-driven Data Engineer with over 4.5 years of experience architecting and delivering production-grade data solutions across the Banking and Healthcare industries. Deep expertise in Databricks, PySpark, ADF, and ADLS. Proven history of leading critical modules, mentoring junior engineers, and deploying highly reliable data pipelines at enterprise scale. Passionate about owning outcomes and delivering measurable business value.
+                </p>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2 class="section-title">Experience</h2>
+            
+            <div class="card">
+                <div class="card-header">
+                    <div>
+                        <h3 class="card-title">Accenture</h3>
+                        <p class="card-subtitle">Senior Data Engineer | Nationwide (UK Banking Domain)</p>
+                    </div>
+                    <span class="card-date">Jan 2024 - Present</span>
+                </div>
+                <div class="card-content">
+                    <ul>
+                        <li>Architected and deployed highly scalable ETL/ELT pipelines using Azure Databricks and PySpark, processing over 1.5 TB of banking transaction data daily with 99.9% SLA adherence.</li>
+                        <li>Optimized Azure infrastructure costs by 21% through serverless architecture, rightsizing, and reserved instances.</li>
+                        <li>Led on-premises to Azure migration using Azure Data Factory with Integration Runtime, migrating 2TB+ legacy data.</li>
+                        <li>Reduced pipeline execution time by 35% through Spark optimization and partitioning strategies.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div>
+                        <h3 class="card-title">Capgemini</h3>
+                        <p class="card-subtitle">Data Engineer (Professional I) | Terumo BCT (Healthcare Domain)</p>
+                    </div>
+                    <span class="card-date">Nov 2021 - Jan 2024</span>
+                </div>
+                <div class="card-content">
+                    <ul>
+                        <li>Designed Azure Databricks Delta Live Tables (DLT) pipelines following Medallion Architecture (Bronze-Silver-Gold) to process JSON device data with region compliance and data quality checks.</li>
+                        <li>Diagnosed and resolved critical production bottlenecks by tuning PySpark jobs and partitioning strategies, improving overall system performance by 25%.</li>
+                        <li>Developed metadata-driven Azure Data Factory pipelines to orchestrate ingestion from multiple source systems, incorporating secure authentication.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="card">
+                <div class="skills-container">
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">SQL</span>
+                    <span class="skill-tag">Azure Data Factory</span>
+                    <span class="skill-tag">ADLS Gen2</span>
+                    <span class="skill-tag">Synapse</span>
+                    <span class="skill-tag">Event Hub</span>
+                    <span class="skill-tag">Logic Apps</span>
+                    <span class="skill-tag">PySpark</span>
+                    <span class="skill-tag">Databricks</span>
+                    <span class="skill-tag">ARM Template</span>
+                    <span class="skill-tag">Delta Lake</span>
+                    <span class="skill-tag">Data Lakehouse</span>
+                    <span class="skill-tag">Azure Monitor</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2 class="section-title">Education</h2>
+            <div class="card">
+                <div class="card-header">
+                    <div>
+                        <h3 class="card-title">Techno College Hooghly</h3>
+                        <p class="card-subtitle">Master of Computer Applications (8.99 GPA)</p>
+                    </div>
+                    <span class="card-date">2021</span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <div>
+                        <h3 class="card-title">Techno India Hooghly</h3>
+                        <p class="card-subtitle">Bachelor of Computer Applications (7.98 GPA)</p>
+                    </div>
+                    <span class="card-date">2019</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2 class="section-title">Certifications & Awards</h2>
+            <div class="card">
+                <div class="card-content">
+                    <ul>
+                        <li><a href="https://credentials.databricks.com/f21c4500-0c77-4d2a-96f7-2abee6d895a0#acc.iNP6w7St" target="_blank" style="color: var(--primary); text-decoration: none;">Databricks Certified Data Engineer Associate</a> (2023)</li>
+                        <li><a href="https://credentials.databricks.com/80d712ef-3825-4927-94cf-70bdfb21fc87#acc.rBpkZVC3" target="_blank" style="color: var(--primary); text-decoration: none;">Databricks Academy Accreditation - Lakehouse Fundamentals</a> (2022)</li>
+                        <li><a href="https://www.credly.com/badges/2ebcd2c3-2896-49fc-ad0e-7d32d4836bdd/linked_in_profile" target="_blank" style="color: var(--primary); text-decoration: none;">Microsoft Certified: Azure Fundamentals (AZ-900)</a> (2022)</li>
+                        <li><strong>Star of the Month - Accenture</strong> (December, 2025)</li>
+                        <li><strong>Outstanding Contribution in Delivery</strong> (June & December, 2022)</li>
+                        <li><strong>WOW Award for Exceptional Teamwork</strong> (November, 2023)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
     </main>
     <script src="script.js"></script>
+    <script>
+        // Simple intersection observer for fade-in animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach((el) => {
+            observer.observe(el);
+        });
+    </script>
 </body>
 </html>
